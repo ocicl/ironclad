@@ -4,7 +4,7 @@ A cryptographic toolkit written in Common Lisp
 
 |---------+--------------------------------------------------|
 | source  | git:https://github.com/sharplispers/ironclad.git |
-| commit  | d48f111                                          |
+| commit  | 27a0ed6                                          |
 | systems | ironclad ironclad-text                           |
 |---------+--------------------------------------------------|
   
